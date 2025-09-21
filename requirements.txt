@@ -1,0 +1,5 @@
+chainlit
+pydantic
+pymongo
+httpx
+asyncio
